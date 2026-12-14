@@ -1,29 +1,29 @@
 class Carlos < Formula
   desc "CARLOS platform binary: edge, host agent, and operator CLI"
   homepage "https://github.com/carlosframework/releases"
-  version "0.61.0"
+  version "0.61.1"
 
   # carlosframework/platform (where carlos is built) is private, so this
   # formula fetches a pre-built binary from carlosframework/releases
   # instead of building from source. See that repo's README for why.
   on_macos do
     on_arm do
-      url "https://github.com/carlosframework/releases/releases/download/v0.61.0/carlos-darwin-arm64"
-      sha256 "a4b6ce986f5db4066ab621231a7bb1eb69d3b78334f6d61b2522720231b2cec0"
+      url "https://github.com/carlosframework/releases/releases/download/v0.61.1/carlos-darwin-arm64"
+      sha256 "15a7ca393db7e8e80a1c1dd5622b19211c02f476ebb15f069de7ee87e653d059"
     end
     on_intel do
-      url "https://github.com/carlosframework/releases/releases/download/v0.61.0/carlos-darwin-amd64"
-      sha256 "6b633c183449f4ced69384b08baeda96636b65d87567eaf87c3ea8188793d94e"
+      url "https://github.com/carlosframework/releases/releases/download/v0.61.1/carlos-darwin-amd64"
+      sha256 "773fddf3bc725a13562d694c6dbc651db10cfbb775c70202d73928cf985141ff"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/carlosframework/releases/releases/download/v0.61.0/carlos-linux-arm64"
-      sha256 "e3b336097e19d358f2323176294e3b5a896e294064f9494f3d701aa506ff4d5e"
+      url "https://github.com/carlosframework/releases/releases/download/v0.61.1/carlos-linux-arm64"
+      sha256 "8ae145d2d79b35d955aa6135d651c58c60a7551d889d1393d2af773cf0702ccf"
     end
     on_intel do
-      url "https://github.com/carlosframework/releases/releases/download/v0.61.0/carlos-linux-amd64"
-      sha256 "19b31fe2f498ce43d14a950f20a924519d7358b9307297eda24da913d8db93c6"
+      url "https://github.com/carlosframework/releases/releases/download/v0.61.1/carlos-linux-amd64"
+      sha256 "b5411f1a014c50a77b01cc0e64f68cfcef2636ae24dbec9aae7cc5262241a9f1"
     end
   end
 
@@ -34,6 +34,6 @@ class Carlos < Formula
   end
 
   test do
-    assert_match "carlos v0.61.0", shell_output("#{bin}/carlos version")
+    assert_match "carlos v0.61.1", shell_output("#{bin}/carlos version")
   end
 end
